@@ -172,10 +172,6 @@ Most students work on their own laptops. However, it may be necessary to provide
 
 Access to a supercomputer will depend on the theme and scale of the hackathon.
 
-Cash prizes can change the dynamics of a hackathon. Rather than sponsoring cash prizes, external partners can provide access to technologies and tools that participants might not otherwise have the opportunity to use.
-
-Multiple groups can work on a common problem and come together to explore and discuss their solutions rather than selecting a winning team.
-
 ### Additional Learning from the University of California, Santa Cruz
 
 It’s important not to underestimate the amount of time that project management and communications take up when organizing a hackathon - especially a hackathon where you have different people participating in different ways.
@@ -185,6 +181,8 @@ We recommend having more than one person to share responsibility for project man
 ### Additional Learning from the University of Texas OSPO
 
 Each hackathon has its own organizing team. It’s essential that students are on the organizing team for promotion (through informal student channels) and participant recruitment.
+
+A useful piece of participant feedback was for the organizers to make more use of social media channels. This particularly relates to announcing winners on LinkedIn where potential employers can learn more about students’ achievements.
 
 We’ve also learned, as organizers, that it’s really important to host internal communications on a group communication platform (e.g. [Discord](https://discord.com/)).
 
@@ -200,13 +198,6 @@ Every team has a mentor and we provide mentor training beforehand.
 
 We also deliver pre-training workshops for participants who are less familiar with open source on GitHub, Jupyter Notebooks, Python.
 
-We’ve found that collaborative open source hackathons tend to attract more women than competitive hackathons.
-
-### Additional Learning from the University of California OSPO Network
-
-There are different models for non-competitive hackathons. One approach is to set the same challenge for all participants and bring them together at a later stage to combine their solutions or work collaboratively on a shared solution.
-
-Mentorship opportunities provided by external sponsors can also serve as an alternative to cash prizes.
 
 ### Additional Learning from George Washington University OSPO
 
@@ -223,7 +214,7 @@ Participants working on the same problem statements explored different approache
 - [CMU Open Source Program Office](https://www.library.cmu.edu/services/ospo), CMU Libraries, Carnegie Mellon University
 - [GW OSPO](https://ospo.gwu.edu/), George Washington University
 - [University of California OSPO Network](https://ucospo.net/)
-- [UCSC OSPO](https://ucsc-ospo.github.io/), University of California, Santa Cruz
+- [UCSC OSPO](https://ucsc-ospo.github.io/). University of California, Santa Cruz
 - [The University of Texas OSPO (UT-OSPO)](https://opensource.utexas.edu/), University of Texas at Austin
 
 ## References
@@ -236,9 +227,10 @@ Participants working on the same problem statements explored different approache
 - [GWU George Hacks - 2025 Innovation Hackathon](https://georgehacks.org)
 - [Reflections on the Civic Tech DC x GW OSPO Hackathon](https://ospo.gwu.edu/reflections-civic-tech-dc-x-gw-ospo-hackathon)
 
+
 ### Related Patterns
 
-- [Organize an Open Source Hackathon](organize-an-open-source-hackathon.md)
+- [Design a Collaborative Open Source Hackathon](design-a-collaborative-open-source-hackathon.md)
 - [Embed wellbeing into Student Hackathons](embed-wellbeing-into-student-hackathons.md)
 - [Enable Student-led Hackathons](enable-student-led-hackathons.md)
 - [Engage a Hackathon Facilitator](engage-a-hackathon-facilitator.md)
@@ -246,3 +238,4 @@ Participants working on the same problem statements explored different approache
 - [Lower the barriers to entry for Student Hackathons](lower-the-barriers-to-entry-for-student-hackathons.md)
 
 ## Contributors & Acknowledgement
+
