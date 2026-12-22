@@ -2,55 +2,51 @@
 
 ## Pattern Summary
 
-Organize a collaborative hackathon that brings together students, developers, researchers, and external partners to work together on real-world challenges, exchange knowledge, develop technical skills, and build solutions through open collaboration.
+Organize a collaborative open source hackaton that focuses on collective problem-solving and knowledge rather than competition.
 
 ## Problem / Challenge
 
-- Students often lack opportunities to collaborate with peers outside their academic departments or areas of specialization.
-- Students may have limited experience working on real-world software projects as part of a diverse team.
-- Individuals with technical skills may lack opportunities to learn from people with different backgrounds and areas of expertise.
-- Traditional hackathons can emphasize competition and prizes rather than collaboration, learning, and knowledge sharing.
-- Participants with limited technical experience may feel discouraged from joining hackathons dominated by experienced developers.
-- External organizations and research groups may have interesting challenges but lack the resources or technical support to explore potential solutions.
-- Participants may develop promising ideas during hackathons but lack opportunities or guidance to continue working on them afterward.
+- Students with little or no technical experience may feel discouraged from participating in competitive hackathons.
+- Competitive hackatons may discourage knowledge sharing between teams. 
+- Students report a lack of ‘hands-on’ opportunities to collaborate on or contribute to ‘real world’ open source projects.
+- Undergraduate students also lack experience of ‘real world’ software development and delivery at scale.
+- Competitive hackatons can prioritize winning over learning and problem solving. 
+- Undergraduate students also lack experience of working collaboratively on software projects outside the classroom.
+
 
 ## Context
 
-A university or research institution where students, faculty, researchers, and external partners can participate in collaborative technical activities.
+A university or research institution. An OSPO has been established.
 
-An Open Source Program Office (OSPO), student organization, academic department, or other institutional group coordinates the hackathon and facilitates participation.
 
 ## Forces
 
-- Students and developers are interested in practical, hands-on learning opportunities.
-- Funding or institutional resources are available to organize a hackathon.
-- Faculty, researchers, and external organizations have challenges that could benefit from collaborative problem-solving.
-- Participants have different levels of technical experience, interests, and academic backgrounds.
-- The organizing team wants to encourage collaboration rather than focus exclusively on competition.
-- Mentors and subject-matter experts are available to provide guidance.
-- Suitable physical or virtual spaces are available for participants to work together.
-- The university has computing infrastructure, technical expertise, and student communities that can support the event.
+- Funding has become available for a hackathon either through external sponsorship or a successful grant application.
+- A hackathon may be scheduled to connect to wider activities (e.g. Hacktoberfest, Earth Day).
+- OSPO staff have the time and resources to organize a hackathon.
+- Physical space is available for participants to work during the hackathon.
+- Universities have computing infrastructure, faculty expertise and research centers that would benefit from more student engagement.
+- Potential participants have varying levels of prior experience and different goals (e.g. learning, networking, competition, portfolio building).
+- Participants from different academic disciplines can bring diverse perespectives and expertise to the hackaton. 
+- Participants that are used to competitive hackatons may have a different expectations regarding prizes and judging. 
 
 ## Solution
 
-Organize a collaborative hackathon that provides participants with an opportunity to work together on shared challenges, exchange knowledge, and develop practical solutions.
-
-Create an environment that encourages teamwork, cross-disciplinary participation, mentorship, and peer learning. Rather than making competition the primary focus, emphasize the process of collaboration, technical exploration, and the development of projects that can continue beyond the event.
+Organize a collaborative open source hackathon that facilitates collaboration on open source projects; promotes open source skills development; and fosters the open source community on campus.
 
 ## Designing the Hackathon
 
-The following areas should be considered when designing and programming a collaborative hackathon:
+The following areas should be considered when designing/programming a collaborative hackathon:
 
-- **Define the objectives:** Establish whether the primary goals are technical skill development, community building, innovation, research advancement, or solving specific challenges.
-- **Choose a hackathon model:** Determine whether the event will be collaborative, competitive, or a combination of both. A collaborative model should prioritize shared learning and teamwork.
-- **Identify project themes:** Select themes based on university priorities, research interests, partner needs, or challenges proposed by participants.
-- **Encourage interdisciplinary participation:** Bring together participants from different academic departments, technical backgrounds, and areas of expertise.
-- **Establish team formation processes:** Allow participants to form teams based on shared interests, complementary skills, or project ideas.
-- **Recruit mentors:** Involve experienced developers, faculty members, researchers, and industry professionals who can guide participants.
-- **Make participation accessible:** Provide opportunities for beginners and experienced participants to contribute meaningfully.
-- **Encourage open collaboration:** Where appropriate, use open source tools, public repositories, and collaborative development practices.
-- **Define expected outcomes:** Encourage teams to produce prototypes, demonstrations, documentation, research outputs, or other tangible deliverables.
-- **Plan for sustainability:** Consider how projects can continue after the hackathon through ongoing mentorship, open source contributions, or partnerships.
+- The theme should take the following into account: the wider university’s priorities; specific requests from an external sponsor and existing research and open source projects on campus that would benefit from a hackathon’s input.
+- The hackathon model should be centered around shared goals and provide teams to the oppurtunity to collaborate with each other. 
+- Consider how teams will be formed based on the participants academic discipline, experience and interests. 
+- The hackaton should consider how participants will be recognized for their contibutions in collaborative non-competitive way.
+- The audience and stakeholders including participants, mentors and judges.
+- The hackaton should consider how participants with limited experience can contribute to projects. 
+- Provide oppurtunities for teams to discuss their challenges and progress so that they can learn from one another.
+- Participation from minors - any participation from minors will require liaising with risk or event management teams and further decisions on waivers; transport to and from the venue; and an appropriate finish time for this cohort each day.
+- The threshold for participation i.e. do participants need to be physically present at all times?
 
 ## Identifying and Engaging Partners
 
