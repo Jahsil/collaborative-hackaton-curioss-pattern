@@ -114,101 +114,135 @@ The following includes but is not limited to:
 
 The following resources may be useful:
 
-- A venue with dedicated spaces for collaborative work.
-- Reliable Wi-Fi and internet connectivity.
-- Power strips and extension cables.
-- Projectors and presentation screens.
-- Whiteboards and flipcharts.
-- Name badges and registration materials.
-- Participants' laptops and chargers.
-- External monitors where available.
-- Development environments, software tools, and technical documentation.
-- Shared communication platforms for participants and organizers.
-- Food, refreshments, and designated break areas.
-- Cloud computing resources where projects require additional computational capacity.
+- Power strips
+- Name badges
+- Pens
+- Whiteboards or flipcharts
+- External screens/monitors are useful but may not be essential.
+- Shared code repositories (e.g. GitHub or GitLab) to allow participants to work together on open source projects.
+- Communication platforms (e.g. Discord or Zulip) for sharing ideas, resources and updates across teams.
+- Shared documents for recording ideas, documenting progress and taking notes during group discussions.
+- Cloud computing platforms (e.g. Jetstream2) may be necessary for projects with high-performance computing requirements.
 
 ## Post-Hackathon Tasks
 
-- Send thank-you communications to participants, mentors, volunteers, and partners.
-- Publish an event summary on the OSPO website and university communication channels.
-- Share project demonstrations, GitHub repositories, and other deliverables.
-- Highlight participant contributions and collaborative achievements.
-- Encourage teams to continue developing promising projects.
-- Connect participants with relevant open source communities, research groups, and external partners.
-- Review participant feedback and survey results.
-- Document lessons learned and recommendations for future events.
-- Maintain communication with participants and partners to support continued collaboration.
+- Send ‘Thank You’ communications to participants, mentors, judges and volunteers.
+- Report outcomes publicly on the OSPO website, newsletter, campus press and social media channels. Links to all deliverables and outputs should be shared in communications e.g. finalist projects, GitHub repos.
+- Review survey data for learning.
+- Document lessons learned to improve future events.
 
 ## Resulting Context
 
-Participants gain practical experience working on collaborative projects and develop technical, communication, and teamwork skills.
+Participants learn about open source best practices; gain practical technical experience; and produce portfolio-worthy projects.
 
-Students build connections with peers, faculty, researchers, and external professionals from different backgrounds.
+Participants develop networking connections and the wider open source community on campus is strengthened.
 
-The university strengthens its technical and innovation community by creating opportunities for interdisciplinary collaboration.
+Faculty research advances through collaborative problem-solving.
 
-Mentors and external partners gain opportunities to engage with students, share expertise, and explore potential solutions to real-world challenges.
+Open source contributions may extend beyond the event if sustainability is planned.
 
-Projects developed during the hackathon may continue through open source contributions, research collaborations, and ongoing partnerships.
+Hackathons also have the potential to position the university as a leader in open source or as an innovation hub in relation to the event’s chosen theme.
 
-A collaborative approach creates a more inclusive environment where participants can learn from one another, contribute according to their abilities, and develop lasting professional and academic connections.
+Participants learn from one another by sharing ideas, knowledge and resources within and across teams.
+
+Less experienced participants gain confidence and develop new skills by working alongside more experienced participants.
+
+Participants gain a better understanding of the value of both technical and non-technical contributions to open source projects.
+
+Relationships formed during the hackathon may lead to further collaboration across academic departments.
+
+Collaborative hackathons help foster a culture of collaboration and knowledge sharing across campus.
 
 ## Other Learning
 
-- Hackathons require significant planning and coordination, particularly when multiple departments, external partners, mentors, and student organizations are involved.
-- Clearly defined roles and responsibilities help prevent confusion during the event.
-- Participant attendance may be lower than registration numbers, so organizers should account for this when planning resources and team formation.
-- Team formation is an important part of the experience. Participants benefit from opportunities to connect with others who have complementary skills.
-- Mentors should be accessible throughout the event without taking ownership of participants' projects.
-- Regular progress check-ins help organizers identify challenges and provide support before teams fall behind.
-- Providing introductory resources and technical workshops can reduce barriers for participants with limited experience.
-- Organizers should balance structured activities with sufficient time for independent teamwork and informal collaboration.
-- Projects may remain short-term prototypes without intentional post-event support and sustainability planning.
-- Collecting feedback from participants and mentors helps improve the structure and delivery of future hackathons.
+- Actual attendance tends to be lower than registration numbers and this should be considered as part of the planning process.
+- Hackathon organizers manage intensive communication demands and coordination before and during the event. Scheduling a rest break when the hackathon ends is essential.
+- Success creates expectations for future events, requiring ongoing resource commitments.
+- Projects may remain short-term without intentional sustainability planning.
+- Participants who are accustomed to competitive hackathons may need time to adjust to a collaborative approach.
+- Collaboration does not always happen naturally. Organizers may need to provide opportunities for participants to interact and share knowledge across teams.
+- Differences in skill levels and experience may lead to some participants taking on more work than others. Mentors and facilitators can help ensure that everyone has an opportunity to contribute.
 
-## Additional Learning from GW Open Source Program Office
 
-The Civic Tech DC × GW OSPO Hackathon, held at George Washington University's Science and Engineering Hall (SEH), provided practical experience in organizing a collaborative hackathon involving university participants and external partners.
+### Additional Learning from Carnegie Mellon University OSPO
 
-The event brought together participants to work on different project tracks, including RideScore DC and Federal Election Commission (FEC) data.
+A significant amount of project management and time is required for hackathons. It’s important that the OSPO lead ensures that everyone involved understands their role, tasks and the event schedule.
 
-Several lessons emerged from the experience:
+Most students work on their own laptops. However, it may be necessary to provide some monitors.
 
-- **External partnerships add value:** Working with external organizations provides participants with real-world challenges, domain knowledge, and opportunities to engage with communities beyond the university.
-- **Multiple project tracks encourage participation:** Offering different project areas allows participants to choose challenges that align with their interests and technical skills.
-- **Dedicated working spaces support collaboration:** Providing teams with spaces to work together encourages communication, brainstorming, and peer learning.
-- **Mentorship is important:** Access to mentors and subject-matter experts helps participants overcome technical challenges and make progress.
-- **Practical demonstrations encourage knowledge sharing:** Giving teams opportunities to demonstrate their work allows participants to learn about projects beyond their own teams.
-- **Clear communication is essential:** Organizers need to communicate schedules, expectations, project information, and available resources throughout the event.
-- **Projects can have value beyond the event:** Sharing repositories and documenting project outcomes creates opportunities for continued development and future contributions.
+Access to a supercomputer will depend on the theme and scale of the hackathon.
 
-The experience highlights the importance of combining university resources, external partnerships, mentorship, and collaborative working environments when organizing a successful hackathon.
+Cash prizes can change the dynamics of a hackathon. Rather than sponsoring cash prizes, external partners can provide access to technologies and tools that participants might not otherwise have the opportunity to use.
+
+Multiple groups can work on a common problem and come together to explore and discuss their solutions rather than selecting a winning team.
+
+### Additional Learning from the University of California, Santa Cruz
+
+It’s important not to underestimate the amount of time that project management and communications take up when organizing a hackathon - especially a hackathon where you have different people participating in different ways.
+
+We recommend having more than one person to share responsibility for project management and to ensure seamless communication loops.
+
+### Additional Learning from the University of Texas OSPO
+
+Each hackathon has its own organizing team. It’s essential that students are on the organizing team for promotion (through informal student channels) and participant recruitment.
+
+We’ve also learned, as organizers, that it’s really important to host internal communications on a group communication platform (e.g. [Discord](https://discord.com/)).
+
+Our hackathon teams have access to the supercomputing center in Indiana and we pre-set our event with that.
+
+Students bring their own laptops and their own power supply. We have extra power supply and power strips on hand for students.
+
+We also provide each team with a dedicated space to work.
+
+We host ‘pop-in’ presentations three times a day to keep people on track and make sure everybody's okay.
+
+Every team has a mentor and we provide mentor training beforehand.
+
+We also deliver pre-training workshops for participants who are less familiar with open source on GitHub, Jupyter Notebooks, Python.
+
+We’ve found that collaborative open source hackathons tend to attract more women than competitive hackathons.
+
+### Additional Learning from the University of California OSPO Network
+
+There are different models for non-competitive hackathons. One approach is to set the same challenge for all participants and bring them together at a later stage to combine their solutions or work collaboratively on a shared solution.
+
+Mentorship opportunities provided by external sponsors can also serve as an alternative to cash prizes.
+
+### Additional Learning from George Washington University OSPO
+
+We partnered with Civic Tech DC to organize a collaborative hackathon focused on two civic technology projects: RideScore DC and a Federal Election Commission (FEC) data project. RideScore DC focused on street safety in Washington, DC, while the FEC track focused on making campaign finance data more accessible to the public.
+
+Working with an external partner on existing projects provided an opportunity for participants from different backgrounds to come together and work on challenges affecting their local community.
+
+Although we had judges at the hackathon, there were no winners. The judging sessions focused on providing constructive feedback rather than ranking projects. This allowed participants to focus on their projects and learn from one another rather than compete for prizes.
+
+Participants working on the same problem statements explored different approaches and developed a range of solutions, including interactive maps, 3D visualizations, dashboards and mobile applications. A collaborative hackathon does not necessarily require everyone to work on a single solution. Participants can work on different solutions and learn from each other by sharing their work.
 
 ## Known Instances
 
-- GW OSPO × Civic Tech DC Hackathon, George Washington University.
-- GW OSPO, George Washington University.
-- Civic Tech DC.
-- RideScore DC Hackathon track.
-- Federal Election Commission (FEC) Data Hackathon track.
+- [CMU Open Source Program Office](https://www.library.cmu.edu/services/ospo), CMU Libraries, Carnegie Mellon University
+- [GW OSPO](https://ospo.gwu.edu/), George Washington University
+- [University of California OSPO Network](https://ucospo.net/)
+- [UCSC OSPO](https://ucsc-ospo.github.io/), University of California, Santa Cruz
+- [The University of Texas OSPO (UT-OSPO)](https://opensource.utexas.edu/), University of Texas at Austin
 
 ## References
 
-- GW OSPO Hackathon event documentation.
-- Civic Tech DC.
-- RideScore DC project resources.
-- GW OSPO project repositories and event materials.
+- [UCSC GraceHacks 2023 repository](https://github.com/emmet0r/gracehacks)
+- [UCSC Hacktoberfest 2024 event page](https://ucsc-ospo.github.io/event/20241010/)
+- [UCSC Hacktoberfest 2024 repository](https://github.com/emmet0r/hacktoberfest-2024)
+- [UCSC’s 2024 Ideathon (included OSPO-sponsored prize track)](https://lu.ma/d8afz220)
+- [OpenHatch: Open Source Comes to Campus](https://github.com/openhatch/open-source-comes-to-campus)
+- [GWU George Hacks - 2025 Innovation Hackathon](https://georgehacks.org)
+- [Reflections on the Civic Tech DC x GW OSPO Hackathon](https://ospo.gwu.edu/reflections-civic-tech-dc-x-gw-ospo-hackathon)
 
-## Related Patterns
+### Related Patterns
 
-- Organize an Open Source Hackathon.
-- Design a Collaborative Open Source Hackathon.
-- Embed Wellbeing into Student Hackathons.
-- Enable Student-led Hackathons.
-- Engage a Hackathon Facilitator.
-- Collaborate with External Partners on Open Source Hackathons.
-- Lower the Barriers to Entry for Student Hackathons.
+- [Organize an Open Source Hackathon](organize-an-open-source-hackathon.md)
+- [Embed wellbeing into Student Hackathons](embed-wellbeing-into-student-hackathons.md)
+- [Enable Student-led Hackathons](enable-student-led-hackathons.md)
+- [Engage a Hackathon Facilitator](engage-a-hackathon-facilitator.md)
+- [Collaborate with External Partners on Open Source Hackathons](collaborate-with-external-partners-on-open-source-hackathons.md)
+- [Lower the barriers to entry for Student Hackathons](lower-the-barriers-to-entry-for-student-hackathons.md)
 
 ## Contributors & Acknowledgement
-
-Developed based on practical experience and lessons learned from organizing collaborative hackathon activities at George Washington University, including the GW OSPO × Civic Tech DC Hackathon at Science and Engineering Hall.
