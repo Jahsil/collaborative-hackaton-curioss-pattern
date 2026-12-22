@@ -48,48 +48,51 @@ The following areas should be considered when designing/programming a collaborat
 - Participation from minors - any participation from minors will require liaising with risk or event management teams and further decisions on waivers; transport to and from the venue; and an appropriate finish time for this cohort each day.
 - The threshold for participation i.e. do participants need to be physically present at all times?
 
-## Identifying and Engaging Partners
+## Finances
 
-Successful collaborative hackathons benefit from participation across different university departments and external organizations.
+During the planning stage, the following financial process/budget lines should be considered:
 
-Potential partners include members of:
+- The overall budget.
+- A food budget for participants.
+- Providing clear instructions for funding and payment processes.
+- Funding for shared resources and tools that support collaboration during the hackathon.
 
-- IT departments.
-- Computer science and engineering departments.
-- Research centers and laboratories.
-- Open Source Program Offices.
-- Student organizations and clubs.
-- Industry partners.
-- Nonprofit organizations.
-- University communications and marketing teams.
-- Alumni and professional networks.
+## Identify internal partners
 
-Partners can contribute by proposing challenges, recruiting participants, providing mentors, offering technical resources, and helping identify opportunities for continued development.
+Typical partners include members of:
 
-Student organizations are particularly valuable for promoting the event and encouraging participation through existing student networks.
+- IT team
+- Research centers
+- Computing departments
+- Communications/marketing team
+- Student support services
+- Student organizations
+- For research hackathons, recruit faculty to propose research projects and provide mentorship.
 
-## Critical First Steps
+Student organizations are also valuable in terms of hackathon promotion and recruitment of participants.
 
-- Establish an organizing team consisting of staff, students, and relevant partners.
-- Define the purpose, goals, and expected outcomes of the hackathon.
-- Identify potential project themes and challenges.
-- Recruit partners, mentors, and subject-matter experts.
-- Secure an appropriate venue with sufficient space for opening sessions, teamwork, presentations, and informal discussions.
-- Select a date that considers the academic calendar, university events, and participant availability.
-- Develop an event schedule covering introductions, team formation, project development, mentor sessions, breaks, and final demonstrations.
-- Establish a communication channel for organizers, mentors, and participants.
-- Share a save-the-date announcement once the event date is confirmed.
+Involve open source project maintainers on campus to provide guidance to participants during and after the hackaton. 
+
+## Critical first steps
+
+- Set up an organizing team comprising both colleagues and students (where possible).
+- Secure an appropriate venue that includes both a large space for opening, closing, awards and teamwork and smaller spaces for workshops, small group work, solo working and rest breaks.
+- Select a date that takes account of the academic, sports and events calendar. Consideration should be given to potential participants who will not be able to miss class during weekdays.
+- As soon as the date is confirmed, share a ‘save the date’.
+- Identify open source projects that would benefit from collaborative hackaton. 
+- Establish a clear objective for the hackaton and communicate it is collaborative rather than competitive. 
+
 
 ## Promoting the Hackathon
 
-- Coordinate with the university's communications and marketing teams to establish consistent messaging.
-- Promote the event through the OSPO and university websites.
-- Leverage student organizations, academic departments, and research groups to reach potential participants.
-- Ask faculty members to announce the event during lectures and through academic communication channels.
-- Share promotional materials through university mailing lists and social media.
-- Encourage external partners to promote the event through their networks.
-- Clearly communicate that participants with different levels of experience and technical backgrounds are welcome.
-- Include a registration link and relevant information about the event in all promotional materials.
+- Prioritize engagement with the institution’s communications/marketing team to agree on key communication points and messaging.
+- Promote the hackathon on the OSPO website and university website (if possible).
+- Leverage student communication channels to promote the event.
+- Share flyers in and around campus.
+- Request faculty to make announcements or make announcements at lectures.
+- All communications should include a link to the hackathon registration form.
+- Clearly communicate the collaborative nature of the hackathon, emphasizing opportunities for learning, knowledge sharing and contributing to open source projects rather than competition.
+- Encourage participation from students across different academic departments and with varying levels of technical experience.
 
 ## Other Important Tasks
 
