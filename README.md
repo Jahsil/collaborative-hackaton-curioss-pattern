@@ -96,21 +96,19 @@ Involve open source project maintainers on campus to provide guidance to partici
 
 ## Other Important Tasks
 
-The following activities should be considered when organizing the event:
+The following includes but is not limited to:
 
-- Develop a registration form to collect participant information, interests, and experience levels.
-- Send registration confirmations and event reminders.
-- Recruit mentors, volunteers, and facilitators.
-- Establish clear expectations for participants, mentors, judges, and volunteers.
-- Prepare project descriptions and problem statements.
-- Organize introductory workshops or orientation sessions where necessary.
-- Provide technical resources and documentation before the event.
-- Facilitate team formation and help participants connect with others who share their interests.
-- Schedule mentor check-ins throughout the event.
-- Organize informal progress presentations to encourage knowledge sharing between teams.
-- Arrange a final demonstration session where participants present their work.
-- Collect feedback from participants, mentors, and partners.
-- Develop pre-event and post-event surveys to evaluate the experience.
+- Emailing people with the registration form and sending reminders about the event to participants.
+- Recruiting mentors and judges.
+- Recruiting volunteers for support during the event. Support roles may include guides and facilitators.
+- Preparing explainers that outline the expectations of each role. Copies of the explainers should be on hand during the event.
+- Defining how individual and collective contributions will be recognised.
+- Hosting orientation/induction workshops before or during the hackathon to familiarize both participants, volunteers and mentors with the collaborative nature of the event.
+- Devising problem statements.
+- Ensuring that catering includes snacks and drinks that are available in between meals.
+- Developing and sharing pre and post surveys to evaluate the impact for all involved.
+- Establishing a shared communication channel for participants to exchange ideas, ask questions and share resources.
+- Providing opportunities for participants to form teams based on shared interests and complementary skills.
 
 ## Equipment and Resources
 
