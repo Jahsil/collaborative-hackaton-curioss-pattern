@@ -225,6 +225,7 @@ Participants working on the same problem statements explored different approache
 - [UCSC’s 2024 Ideathon (included OSPO-sponsored prize track)](https://lu.ma/d8afz220)
 - [OpenHatch: Open Source Comes to Campus](https://github.com/openhatch/open-source-comes-to-campus)
 - [GWU George Hacks - 2025 Innovation Hackathon](https://georgehacks.org)
+- [Civic Tech DC x GW OSPO Hackathon: RideScore DC + FEC Data](https://luma.com/civictech-gw-hackathon)
 - [Reflections on the Civic Tech DC x GW OSPO Hackathon](https://ospo.gwu.edu/reflections-civic-tech-dc-x-gw-ospo-hackathon)
 
 
